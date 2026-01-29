@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>bauns-test</title>
+  <script type="module" src="/src/main.js"></script>
+</head>
+
+<body>
+  <header class="mobile-header">
+    <img src="./assets/images/icons/BIGHEARTS.svg" alt="Logo" class="mobile-logo">
+    <div class="mobile-controls">
+      <button class="icon-btn"><img src="/assets/images/icons/call.svg"></button>
+      <button class="icon-btn notification"><img src="/assets/images/icons/notifications.svg"></button>
+      <button class="icon-btn"><img src="/assets/images/icons/menu.svg"></button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar layout__sidebar">
+      <div class="sidebar__logo">
+        <img src="./assets/images/icons/BIGHEARTS.svg" alt="Big Hearts" class="sidebar__logo-img">
+      </div>
+
+      <nav class="sidebar__nav">
+        <ul class="nav-list">
+          <li class="nav-list__item">
+            <a href="#" class="nav-list__link nav-list__link--active">
+              <div class="nav-list__link-icon">
+                <img src="./assets/images/icons/main_icon.svg" alt="Главная" class="nav-list__link-icon">
+              </div>
+              <span class="nav-list__text">Главная</span>
+            </a>
+          </li>
+          <li class="nav-list__item">
+            <a href="#" class="nav-list__link">
+              <div class="nav-list__link-icon">
+                <img src="./assets/images/icons/profile_icon.svg" alt="Профиль" class="nav-list__link-icon">
+              </div>
+              <span class="nav-list__text">Профиль</span>
+            </a>
+          </li>
+          <li class="nav-list__item">
+            <a href="#" class="nav-list__link">
+              <div class="nav-list__link-icon">
+                <img src="./assets/images/icons/services_icon.svg" alt="Профиль" class="nav-list__link-icon">
+              </div>
+              <span class="nav-list__text">Услуги</span>
+            </a>
+          </li>
+          <li class="nav-list__item">
+            <a href="#" class="nav-list__link">
+              <div class="nav-list__link-icon">
+                <img src="./assets/images/icons/event_icon.svg" alt="Профиль" class="nav-list__link-icon">
+              </div>
+              <span class="nav-list__text">Мероприятия</span>
+            </a>
+          </li>
+          <li class="nav-list__item">
+            <a href="#" class="nav-list__link">
+              <div class="nav-list__link-icon">
+                <img src="./assets/images/icons/doc_icon.svg" alt="Профиль" class="nav-list__link-icon">
+              </div>
+              <span class="nav-list__text">Мои документы</span>
+            </a>
+          </li>
+          <li class="nav-list__item">
+            <a href="#" class="nav-list__link">
+              <div class="nav-list__link-icon">
+                <img src="./assets/images/icons/faq_icon.svg" alt="Профиль" class="nav-list__link-icon">
+              </div>
+              <span class="nav-list__text">FAQ</span>
+            </a>
+            </a>
+          </li>
+          <li class="nav-list__item">
+            <a href="#" class="nav-list__link">
+              <div class="nav-list__link-icon">
+                <img src="./assets/images/icons/info_icon.svg" alt="Профиль" class="nav-list__link-icon">
+              </div>
+              <span class="nav-list__text">Мои уведомления</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="sidebar__bottom">
+        <div class="sidebar__footer hotline">
+          <div class="hotline-phone">
+            <span class="hotline__label">ГОРЯЧАЯ ЛИНИЯ</span>
+            <a href="tel:88003505785" class="hotline__number">8 800 350 57 85</a>
+          </div>
+          <div class="icon-phone">
+            <img src="./assets/images/icons/phone_icon.svg" alt="">
+          </div>
+        </div>
+        <div class="error">
+          <img src="./assets/images/icons/info_icon.svg" alt="Ошибка" class="error">
+          <span class="error__text">Сообщить об ошибке</span>
+        </div>
+
+        <div class="main-site">
+          <a href="#" class="main-site-text">Основной сайт</a>
+          <p class="copyright">© 2019–2025 БФ «Онкологика»</p>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content layout__main">
+      <div class="content-wrap">
+        <div class="content-main">
+          <div class="user-info-container">
+            <user-info class="user-info">
+              <div class="user-info__user user-profile">
+                <div class="user-profile__avatar">
+                </div>
+                <span class="user-profile__name">Имя Ф.</span>
+              </div>
+
+              <div class="user-info__location region">
+                <span class="region__label">Ваш регион: </span>
+                <href class="region__href">Москва</href>
+                <img src="./assets/images/icons/location_icon.svg" alt="Локация">
+              </div>
+            </user-info>
+
+            <section class="promo-section">
+              <div class="promo-container">
+                <div class="promo-card promo-card--orange">
+                  <p class="promo-card__title">Как вам помочь?</p>
+                  <div class="promo-card__chips">
+                    <a href="#" class="chip">Нужна финансовая поддержка</a>
+                    <a href="#" class="chip">Нужна моральная поддержка</a>
+                    <a href="#" class="chip">Хочу поговорить</a>
+                    <a href="#" class="chip">Хочу на мероприятие</a>
+                    <a href="#" class="chip">Нужна мед.помощь</a>
+                  </div>
+                  <div class="helper-button">
+                    <a href="#" class="hlp-btn">Связаться с поддержкой</a>
+                  </div>
+                </div>
+
+                <div class="promo-side-cards">
+                  <div class="side-card side-card--heart">
+                    <div class="side-card__white-plate">
+                      <span class="side-card__text">Как получить<br> помощь?</span>
+                    </div>
+                  </div>
+
+                  <div class="side-card side-card--white">
+                    <div class="side-card__white-plate">
+                      <span class="side-card__text">Как записаться <br>на мероприятие?</span>
+                    </div>
+                  </div>
+
+                  <div class="side-card side-card--whoman">
+                    <div class="side-card__white-plate">
+                      <span class="side-card__text">Какие документы <br>нужно собрать?</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <section class="requests">
+            <div class="container-requests">
+              <div class="tab-requests">
+                <div class="requests__user-info">
+                  <p class="requests__title">Ваши заявки</p>
+                  <a href="#" class="requests__all-link">Все заявки</a>
+                </div>
+                <div class="tabs-item">
+                  <a href="#" class="tab-request__btn active" data-filter="all">Все</a>
+                  <a href="#" class="tab-request__btn" data-filter="approved">Одобренные</a>
+                  <a href="#" class="tab-request__btn" data-filter="pending">В обработке</a>
+                  <a href="#" class="tab-request__btn" data-filter="rejected">Отклоненные</a>
+                  <a href="#" class="tab-request__btn" data-filter="document">Черновики</a>
+                </div>
+              </div>
+
+              <div class="requests__list">
+                <div class="request-card filter-item approved">
+                  <div class="request-card__header">
+                    <span class="status status--approved">Одобрено</span>
+                    <div class="request-card__icon request-card__icon--blue">
+                      <img src="./assets/images/icons/blue-icon.svg" alt="Голубая иконка">
+                    </div>
+                  </div>
+                  <h3 class="request-card__title">Обследование</h3>
+                  <div class="request-card__footer">
+                    <a href="#" class="request-card__btn--cancel">Отменить</a>
+                  </div>
+                </div>
+
+                <div class="request-card filter-item pending">
+                  <div class="request-card__header">
+                    <span class="status status--pending">В ОБРАБОТКЕ</span>
+                    <div class="request-card__icon request-card__icon--pink">
+                      <img src="./assets/images/icons/pink-icon.svg" alt="Розовая иконка">
+                    </div>
+                  </div>
+                  <h3 class="request-card__title">Второе мнение</h3>
+                  <div class="request-card__footer">
+                    <a href="#" class="request-card__btn--cancel">Отменить</a>
+                  </div>
+                </div>
+
+                <div class="request-card request-card--promo">
+                  <h3 class="request-card__title">Оставьте заявку на помощь!</h3>
+                  <div class="request-card__footer">
+                    <a href="#" class="request-card__btn--all">Все услуги</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+        <aside class="content-right">
+          <div class="content-right__items">
+            <p class="events">Cобытия для вас</p>
+            <a href="#" class="all-see">Смотреть всё</a>
+          </div>
+        </aside>
+      </div>
+    </main>
+  </div>
+</body>
+
+</html>
